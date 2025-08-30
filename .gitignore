@@ -1,0 +1,6 @@
+#Ignoramos el entorno virtual de Python la carpeta, podemos al final /
+_env/
+
+#Si queremos ignorar un archivo ponemos su nombre completo con todo y extensión.
+df_23_08.xlsx
+
